@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ask Aurelius</title>
+  <meta name="description" content="A calm, source-grounded iPhone companion for daily Stoic reflection — every reply cited to the Meditations.">
+  <meta name="robots" content="index,follow">
+  <meta property="og:title" content="Ask Aurelius">
+  <meta property="og:description" content="A calm, source-grounded iPhone companion for daily Stoic reflection — every reply cited to the Meditations.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #faf7f2;
+      --ink: #1a1814;
+      --muted: #6b6457;
+      --rule: #e8e2d6;
+      --accent: #5a4632;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #15130f;
+        --ink: #efeae0;
+        --muted: #948a7a;
+        --rule: #2c2820;
+        --accent: #c8b394;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
+      font-size: 19px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 8rem 1.5rem 4rem;
+      flex: 1;
+    }
+    .eyebrow {
+      font-family: 'Newsreader', Georgia, serif;
+      font-style: italic;
+      color: var(--muted);
+      font-size: 1rem;
+      letter-spacing: 0.04em;
+      margin: 0 0 0.6rem;
+    }
+    h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 500;
+      font-size: 3.4rem;
+      line-height: 1.05;
+      letter-spacing: -0.015em;
+      margin: 0 0 1.5rem;
+    }
+    .lede {
+      font-size: 1.25rem;
+      line-height: 1.5;
+      color: var(--ink);
+      margin: 0 0 2.5rem;
+      max-width: 32ch;
+    }
+    .quote {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-weight: 500;
+      font-size: 1.15rem;
+      line-height: 1.55;
+      color: var(--muted);
+      border-left: 2px solid var(--rule);
+      padding-left: 1.25rem;
+      margin: 3rem 0;
+    }
+    .cite {
+      display: block;
+      font-style: normal;
+      font-size: 0.9rem;
+      margin-top: 0.5rem;
+      letter-spacing: 0.02em;
+    }
+    .principles {
+      margin: 3rem 0 2rem;
+    }
+    .principles p {
+      margin: 0 0 1rem;
+    }
+    .principles strong {
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .links {
+      margin-top: 4rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+    a:hover { text-decoration-thickness: 2px; }
+    footer {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">An iPhone app</p>
+    <h1>Ask Aurelius.</h1>
+    <p class="lede">A calm, source-grounded companion for daily reflection &mdash; every reply cited to Marcus Aurelius' <em>Meditations</em>.</p>
+
+    <div class="principles">
+      <p><strong>Anchored to the text.</strong> When you ask Aurelius a question, the app retrieves real passages from the <em>Meditations</em> and replies in a quiet Stoic voice. Every quote is verified to match the source.</p>
+      <p><strong>Today's reading.</strong> Each day surfaces a single passage and a private prompt. Your journal is end-to-end encrypted on your device.</p>
+      <p><strong>No noise.</strong> No invented quotes. No scholarly footnotes you didn't ask for. No ads, no tracking, no analytics SDKs.</p>
+    </div>
+
+    <blockquote class="quote">
+      "Begin the morning by saying to thyself, I shall meet with the busy-body, the ungrateful, arrogant, deceitful, envious, unsocial."
+      <span class="cite">&mdash; Meditations II.1</span>
+    </blockquote>
+
+    <div class="links">
+      <a href="/privacy.html">Privacy</a>
+      <a href="/support.html">Support</a>
+      <a href="mailto:mattalvaro82@gmail.com">Contact</a>
+    </div>
+  </main>
+  <footer>
+    &copy; 2026 Matthew Alvaro. Translation: George Long, 1862. Public domain.
+  </footer>
+</body>
+</html>
